@@ -28,7 +28,7 @@ def address_key(addr, zip5):
 
 
 # Store names. A chain name followed by a street word ("Kroger Drive Branch") is a street, not a store.
-# Hannaford and Shop 'n Save are always removed, even as street names, to avoid a conflict of interest.
+# Two store names (Hannaford, Shop 'n Save) are matched everywhere, including as street names, as a cautious choice.
 _STREET = (r"(?! (?:ST|STREET|DR|DRIVE|RD|ROAD|AVE|AVENUE|LN|LANE|BLVD|BOULEVARD|SQ|SQUARE|CIR|CIRCLE|WAY|PKWY|LAKE|"
            r"ISLAND|CREEK|RUN|GROVE|FORK|FERRY|MILLS?)\b)")
 _CHAINS = "|".join([
