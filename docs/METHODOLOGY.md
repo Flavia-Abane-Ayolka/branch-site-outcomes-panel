@@ -43,7 +43,7 @@ Counts cover sites in the panel, including US territories. "Reorganization" mean
 
 ## 4. New sites
 
-A new site is an ordinary full-service branch (FDIC type 11) that first appears after 1994, has an establishment date no more than one survey earlier, is not a main office, is not in a store, and does not replace a nearby site of the same bank under 12 CFR 5.3. Service types follow the FDIC dictionary. Removed: 12 and 28 (retail), 13 (home banking), 21 (administrative), and main offices. Any site whose branch name or address ever mentions a supermarket or store chain is also removed, whatever its code. The full list is in `code/sitelib.py`. As a conflict-of-interest precaution, two Maine store brands are removed even where they appear only as a street name. Sites present in 1994 are left-censored: their true start is unknown, so they are never treated as openings.
+A new site is an ordinary full-service branch (FDIC type 11) that first appears after 1994, has an establishment date no more than one survey earlier, is not a main office, is not in a store, and does not replace a nearby site of the same bank under 12 CFR 5.3. Service types follow the FDIC dictionary. Removed: 12 and 28 (retail), 13 (home banking), 21 (administrative), and main offices. Any site whose branch name or address ever mentions a supermarket or store chain is also removed, whatever its code. The full list is in `code/sitelib.py`. As a cautious choice, two store names are matched even where they appear only as a street name. Sites present in 1994 are left-censored: their true start is unknown, so they are never treated as openings.
 
 ## 5. Growth against established peers
 
