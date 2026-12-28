@@ -8,6 +8,8 @@ authors:
     given-names: "Flavia Abane"
     orcid: "https://orcid.org/0009-0002-0001-7550"
     affiliation: "Independent Researcher"
+date-released: "2026-12-28"
+doi: "10.5281/zenodo.25730249"
 license: CC-BY-4.0
 repository-code: "https://github.com/Flavia-Abane-Ayolka/branch-site-outcomes-panel"
 keywords: ["bank branches", "Summary of Deposits", "new site performance", "reference class forecasting", "capital budgeting", "survival"]
