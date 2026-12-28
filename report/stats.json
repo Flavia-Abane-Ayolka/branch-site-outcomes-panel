@@ -1,0 +1,253 @@
+{
+ "first_year": 1994,
+ "last_year": 2026,
+ "rows_loaded": 2898836,
+ "panel_rows": 2435548,
+ "panel_sites": 140270,
+ "openings_all": 51668,
+ "openings_headline": 47108,
+ "cohort_first": 1995,
+ "cohort_last": 2021,
+ "closed5": 0.1273669015878407,
+ "closed5_low": 0.1243866575866696,
+ "closed5_high": 0.13040791618350542,
+ "closed3": 0.07315105714528318,
+ "closed1": 0.021418867283688546,
+ "survival5": 0.8726330984121593,
+ "replaced5": 0.005858877473040673,
+ "closed10": 0.2498410979542833,
+ "reach": {
+  "1": 0.09389063428716991,
+  "3": 0.16510996009170417,
+  "5": 0.2234015453850726
+ },
+ "peer_ratio": {
+  "1": {
+   "10": 0.0626,
+   "25": 0.1302,
+   "50": 0.2514,
+   "75": 0.4885,
+   "90": 0.9380999999999999
+  },
+  "3": {
+   "10": 0.11846999999999998,
+   "25": 0.2261,
+   "50": 0.4091,
+   "75": 0.7269,
+   "90": 1.2802300000000002
+  },
+  "5": {
+   "10": 0.1559,
+   "25": 0.2856,
+   "50": 0.501,
+   "75": 0.8703,
+   "90": 1.4914199999999997
+  }
+ },
+ "peer_ratio_year0": 0.1112,
+ "deposits_k": {
+  "1": {
+   "10": 2531,
+   "25": 5371,
+   "50": 11060,
+   "75": 22160,
+   "90": 43174
+  },
+  "3": {
+   "10": 4964,
+   "25": 9818,
+   "50": 19056,
+   "75": 35448,
+   "90": 64405
+  },
+  "5": {
+   "10": 6883,
+   "25": 13099,
+   "50": 24589,
+   "75": 45665,
+   "90": 82304
+  }
+ },
+ "above_peer_year0": 0.05640914976262408,
+ "by": {
+  "size_class": {
+   "10b_100b": {
+    "openings": 6494,
+    "closed5": 0.16353557129658147,
+    "reach5": 0.24838312288266093,
+    "ratio5": 0.52035
+   },
+   "1b_10b": {
+    "openings": 9331,
+    "closed5": 0.14821562533490515,
+    "reach5": 0.25763583753081126,
+    "ratio5": 0.5291
+   },
+   "over_100b": {
+    "openings": 7206,
+    "closed5": 0.09422703302803219,
+    "reach5": 0.1633361087982237,
+    "ratio5": 0.4801
+   },
+   "under_1b": {
+    "openings": 24077,
+    "closed5": 0.11945009760352203,
+    "reach5": 0.22137309465464966,
+    "ratio5": 0.49485
+   }
+  },
+  "market_type": {
+   "large_metro": {
+    "openings": 25642,
+    "closed5": 0.13329693471648077,
+    "reach5": 0.2076671086498713,
+    "ratio5": 0.484
+   },
+   "micropolitan": {
+    "openings": 3732,
+    "closed5": 0.09458735262593783,
+    "reach5": 0.242497320471597,
+    "ratio5": 0.498
+   },
+   "rural": {
+    "openings": 2484,
+    "closed5": 0.08735909822866345,
+    "reach5": 0.2894524959742351,
+    "ratio5": 0.5716
+   },
+   "small_metro": {
+    "openings": 15250,
+    "closed5": 0.13193442622950818,
+    "reach5": 0.23442622950819672,
+    "ratio5": 0.5238
+   }
+  },
+  "era": {
+   "1995-1999": {
+    "openings": 10558,
+    "closed5": 0.15485887478689145,
+    "reach5": 0.24483803750710362,
+    "ratio5": 0.5459
+   },
+   "2000-2004": {
+    "openings": 10766,
+    "closed5": 0.11424856028237043,
+    "reach5": 0.245216422069478,
+    "ratio5": 0.5502
+   },
+   "2005-2009": {
+    "openings": 14306,
+    "closed5": 0.1268698448203551,
+    "reach5": 0.20026562281560184,
+    "ratio5": 0.46815
+   },
+   "2010-2014": {
+    "openings": 5245,
+    "closed5": 0.11515729265967588,
+    "reach5": 0.21048617731172545,
+    "ratio5": 0.4744
+   },
+   "2015-2021": {
+    "openings": 6233,
+    "closed5": 0.11487245307235681,
+    "reach5": 0.21338039467351194,
+    "ratio5": 0.4508
+   }
+  }
+ },
+ "changed_bank5": 0.2111081021196977,
+ "check_opening_record": 0.9976659484969734,
+ "check_opening_timing": 0.989689135118498,
+ "check_closing_record": 0.976530612244898,
+ "check_closing_timing": 0.976253075808137,
+ "fdic_openings_2001_2026": 45146,
+ "fdic_openings_never_in_deposits": 0.060093917512071944,
+ "fdic_openings_opened_and_closed_between_surveys": 0.02837460683116998,
+ "largest_opener_share": 0.04211598879171266,
+ "n_former_address": 3243,
+ "missing_coordinates": 0.01379808100534941,
+ "undated_sites": 4325,
+ "entry_types": {
+  "present_in_1994": 81297,
+  "new_site": 48349,
+  "excluded_type_or_retail": 12300,
+  "undated_site": 4325,
+  "new_site_former_branch_address": 3599,
+  "older_site_first_reported_late": 3517,
+  "other_service_type": 2960,
+  "main_office": 2504,
+  "relocation": 1768,
+  "undated_new_reporter": 138
+ },
+ "exit_types": {
+  "open_in_2026": 75859,
+  "closed": 73838,
+  "closed_or_id_lost": 8823,
+  "relocated": 2237
+ },
+ "sensitivity": [
+  {
+   "version": "headline",
+   "openings": 47108,
+   "closed_by_year5": 0.1274,
+   "median_peer_ratio_year5": 0.501,
+   "reached_peer_level_by_year5": 0.2234
+  },
+  {
+   "version": "excluding openings at a former branch address",
+   "openings": 43865,
+   "closed_by_year5": 0.1257,
+   "median_peer_ratio_year5": 0.5045,
+   "reached_peer_level_by_year5": 0.2245
+  },
+  {
+   "version": "openings from 1997 on (retail-store codes reliable)",
+   "openings": 43486,
+   "closed_by_year5": 0.1257,
+   "median_peer_ratio_year5": 0.4984,
+   "reached_peer_level_by_year5": 0.2222
+  },
+  {
+   "version": "excluding sites already at peer level in their first survey",
+   "openings": 44494,
+   "closed_by_year5": 0.1295,
+   "median_peer_ratio_year5": 0.4754,
+   "reached_peer_level_by_year5": 0.1778
+  },
+  {
+   "version": "excluding openings within 3 miles of a same-bank closing",
+   "openings": 43965,
+   "closed_by_year5": 0.127,
+   "median_peer_ratio_year5": 0.4944,
+   "reached_peer_level_by_year5": 0.2154
+  },
+  {
+   "version": "excluding the single largest opener",
+   "openings": 45124,
+   "closed_by_year5": 0.1317,
+   "median_peer_ratio_year5": 0.4991,
+   "reached_peer_level_by_year5": 0.2261
+  },
+  {
+   "version": "nearby replacements counted as closings",
+   "openings": 47108,
+   "closed_by_year5": 0.1332,
+   "median_peer_ratio_year5": 0.501,
+   "reached_peer_level_by_year5": 0.2234
+  },
+  {
+   "version": "adding undated sites that started below 25% of peer level",
+   "openings": 48799,
+   "closed_by_year5": 0.1497,
+   "median_peer_ratio_year5": 0.4992,
+   "reached_peer_level_by_year5": 0.2166
+  },
+  {
+   "version": "adding every undated site (upper bound)",
+   "openings": 51433,
+   "closed_by_year5": 0.1778,
+   "median_peer_ratio_year5": 0.5066,
+   "reached_peer_level_by_year5": 0.2334
+  }
+ ]
+}

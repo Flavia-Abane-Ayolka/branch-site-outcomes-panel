@@ -1,0 +1,9 @@
+data/raw/*.gz
+data/raw/*.csv
+data/raw/*.txt
+data/raw/*.xlsx
+!data/raw/PROVENANCE.txt
+__pycache__/
+.pytest_cache/
+.env
+data/raw/*.xls

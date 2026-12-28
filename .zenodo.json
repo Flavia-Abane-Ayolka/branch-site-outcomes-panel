@@ -1,0 +1,24 @@
+{
+ "title": "Branch Site Outcomes Panel",
+ "upload_type": "dataset",
+ "version": "1.0.0",
+ "access_right": "open",
+ "license": "cc-by-4.0",
+ "language": "eng",
+ "creators": [
+  {
+   "name": "Ayolka, Flavia Abane",
+   "orcid": "0009-0002-0001-7550",
+   "affiliation": "Independent Researcher"
+  }
+ ],
+ "description": "<p>A branch-year panel of openings, relocations and closures of US bank branches reported in the FDIC Summary of Deposits, 1994 to 2026, joined to Census population and metropolitan area files. It identifies new sites, separates them from acquired and relocated branches, and reports deposit growth at years 1, 3 and 5 relative to established local branches, and five-year survival, as distributions by institution size and market type. Main offices and retail-store, administrative and internet branches are excluded. Of 47,108 sites opened 1995 to 2021, 12.7% closed within five years and the median survivor held 50% of the deposits of established local branches.</p><p>Data, tables, figures and documents are CC BY 4.0. Code is MIT. Underlying sources are public data from the FDIC, the U.S. Census Bureau and the Bureau of Labor Statistics, none of which endorses this work. A closing is not evidence of financial failure, and deposits are not profit. See docs/LIMITATIONS.md.</p>",
+ "keywords": [
+  "bank branches",
+  "Summary of Deposits",
+  "new site performance",
+  "reference class forecasting",
+  "capital budgeting",
+  "survival analysis"
+ ]
+}

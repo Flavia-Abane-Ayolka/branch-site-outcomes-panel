@@ -1,0 +1,7 @@
+peer_rule,coverage,median_year0,median_year1,median_year3,median_year5,share_at_level_year5
+"main rule: 10+ year branches, same county",1.0,0.1112,0.2514,0.4091,0.501,0.2011
+"peers 5+ years old, same county",0.965,0.1183,0.2704,0.443,0.5643,0.2356
+"peers 20+ years old, same county",0.9284,0.0996,0.2272,0.3697,0.455,0.1721
+"10+ years, same county and bank-size group",0.7608,0.1211,0.2741,0.4422,0.5376,0.2381
+"10+ years, same state and market type",1.0,0.1149,0.2584,0.42,0.5143,0.2077
+"main rule, excluding sites that ever held $1 billion",1.0,0.1102,0.2499,0.4058,0.4975,0.1952

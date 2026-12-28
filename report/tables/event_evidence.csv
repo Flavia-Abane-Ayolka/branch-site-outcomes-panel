@@ -1,0 +1,15 @@
+event_type,ambiguous,confirmed_by_fdic_event,inferred,not_an_opening,supported_by_fdic_date,total
+acquired_by_other_bank,0,57972,5214,0,0,63186
+administrative_id_change,0,0,394,0,0,394
+already_open_1994,0,0,0,74154,0,74154
+closure,0,48221,13697,0,0,61918
+closure_or_id_lost,8574,0,0,0,0,8574
+first_report_of_older_site,0,0,0,3517,0,3517
+first_report_undated,4463,0,0,0,0,4463
+opening,0,40527,0,0,11421,51948
+opening_other_service_type,0,2067,21,0,872,2960
+relocation_new_id,0,1346,26,0,396,1768
+relocation_same_id,0,10437,3550,0,0,13987
+reorganization_same_holding_company,0,53047,333,0,0,53380
+replaced_by_nearby_site,0,1306,619,0,0,1925
+returned_after_missing_years,3763,0,0,0,0,3763

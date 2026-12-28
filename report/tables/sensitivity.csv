@@ -1,0 +1,10 @@
+version,openings,closed_by_year5,median_peer_ratio_year5,reached_peer_level_by_year5
+headline,47108,0.1274,0.501,0.2234
+excluding openings at a former branch address,43865,0.1257,0.5045,0.2245
+openings from 1997 on (retail-store codes reliable),43486,0.1257,0.4984,0.2222
+excluding sites already at peer level in their first survey,44494,0.1295,0.4754,0.1778
+excluding openings within 3 miles of a same-bank closing,43965,0.127,0.4944,0.2154
+excluding the single largest opener,45124,0.1317,0.4991,0.2261
+nearby replacements counted as closings,47108,0.1332,0.501,0.2234
+adding undated sites that started below 25% of peer level,48799,0.1497,0.4992,0.2166
+adding every undated site (upper bound),51433,0.1778,0.5066,0.2334

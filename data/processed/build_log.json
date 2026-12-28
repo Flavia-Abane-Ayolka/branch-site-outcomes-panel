@@ -1,0 +1,42 @@
+{
+ "rows_loaded": 2898836,
+ "rows_without_uninumbr": 120261,
+ "rows_linked_by_address": 60679,
+ "rows_linked_by_office_number": 13545,
+ "rows_with_project_id": 46037,
+ "project_id_sites": 10000,
+ "duplicate_site_years_dropped": 0,
+ "renumbered_ids_joined": 2844,
+ "county_pop_match_rate_50_states_dc": 0.99994,
+ "unmatched_counties": [
+  2201,
+  2232,
+  2261,
+  2280
+ ],
+ "sites_total": 160757,
+ "entry_types": {
+  "present_in_1994": 81297,
+  "new_site": 48349,
+  "excluded_type_or_retail": 12300,
+  "undated_site": 4325,
+  "new_site_former_branch_address": 3599,
+  "older_site_first_reported_late": 3517,
+  "other_service_type": 2960,
+  "main_office": 2504,
+  "relocation": 1768,
+  "undated_new_reporter": 138
+ },
+ "exit_types": {
+  "open_in_2026": 75859,
+  "closed": 73838,
+  "closed_or_id_lost": 8823,
+  "relocated": 2237
+ },
+ "sites_with_missing_years": 4040,
+ "sites_with_gap_over_2": 2336,
+ "panel_rows_removed_main_office": 257794,
+ "panel_rows_removed_excluded_or_retail": 205494,
+ "panel_rows": 2435548,
+ "panel_sites": 140270
+}

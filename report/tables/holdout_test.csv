@@ -1,0 +1,5 @@
+reference_class,predicted_closed5,actual_closed5,brier_score,quantile_loss,inside_middle_half,inside_p10_p90
+all openings together,0.1303,0.11487,0.10191,0.27945,0.46468,0.76239
+bank size,0.13156,0.11487,0.10156,0.27898,0.45655,0.75629
+market type,0.13105,0.11487,0.10167,0.27945,0.4632,0.75758
+size and market,0.13016,0.11487,0.10138,0.27885,0.45544,0.75259

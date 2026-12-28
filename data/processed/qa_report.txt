@@ -1,0 +1,131 @@
+QA REPORT
+Plain summary: the checks run on the data. Read this before trusting any number.
+
+1. Row counts and where rows went
+   rows_loaded: 2898836
+   rows_without_uninumbr: 120261
+   rows_linked_by_address: 60679
+   rows_linked_by_office_number: 13545
+   rows_with_project_id: 46037
+   project_id_sites: 10000
+   duplicate_site_years_dropped: 0
+   renumbered_ids_joined: 2844
+   county_pop_match_rate_50_states_dc: 0.99994
+   unmatched_counties: [2201, 2232, 2261, 2280]
+   sites_total: 160757
+   entry_types: {'present_in_1994': 81297, 'new_site': 48349, 'excluded_type_or_retail': 12300, 'undated_site': 4325, 'new_site_former_branch_address': 3599, 'older_site_first_reported_late': 3517, 'other_service_type': 2960, 'main_office': 2504, 'relocation': 1768, 'undated_new_reporter': 138}
+   exit_types: {'open_in_2026': 75859, 'closed': 73838, 'closed_or_id_lost': 8823, 'relocated': 2237}
+   sites_with_missing_years: 4040
+   sites_with_gap_over_2: 2336
+   panel_rows_removed_main_office: 257794
+   panel_rows_removed_excluded_or_retail: 205494
+   panel_rows: 2435548
+   panel_sites: 140270
+
+2. Agreement with FDIC's separate event records (not used to label openings or closings)
+   New sites from 2001 with an FDIC 'Branch Opening' record: 99.8%; opening survey within 1 year: 99.0%
+   Closings and replacements from 2000 with an FDIC 'Branch Closing' record: 97.7%; within 1 year where present: 97.6%
+   FDIC full-service openings 2001-2026: 45146; never seen in a June survey: 6.0% (opened and closed between two surveys: 2.8%)
+
+3. Where FDIC full-service openings landed in this project
+   entry_type
+   new_site                          0.8035
+   never in a June survey            0.0601
+   new_site_former_branch_address    0.0578
+   relocation                        0.0296
+   excluded_type_or_retail           0.0296
+   older_site_first_reported_late    0.0127
+   present_in_1994                   0.0039
+   other_service_type                0.0021
+   undated_site                      0.0006
+   main_office                       0.0001
+   undated_new_reporter              0.0000
+
+4. Starting balance by entry type (median share of local peer level in first survey; new sites should be low, older or moved sites high)
+                                   median   size
+   entry_type                                   
+   new_site                         0.110  46795
+   new_site_former_branch_address   0.108   3512
+   older_site_first_reported_late   0.689   3299
+   other_service_type               0.000   1363
+   present_in_1994                  0.885  61603
+   relocation                       0.662   1688
+   undated_new_reporter             0.526    131
+   undated_site                     0.477   4194
+
+5. Range checks
+   negative deposits: 0   duplicate site-years: 0   ages below 0: 0
+   peer level source: {'county': 0.9446, 'state_market': 0.039, 'cbsa': 0.0162, 'none': 0.0002}
+   headline sites with no map coordinates: 1.4%
+
+6. Sensitivity
+                                                       version  openings  closed_by_year5  median_peer_ratio_year5  reached_peer_level_by_year5
+                                                      headline     47108            0.127                    0.501                        0.223
+                 excluding openings at a former branch address     43865            0.126                    0.504                        0.224
+           openings from 1997 on (retail-store codes reliable)     43486            0.126                    0.498                        0.222
+   excluding sites already at peer level in their first survey     44494            0.130                    0.475                        0.178
+      excluding openings within 3 miles of a same-bank closing     43965            0.127                    0.494                        0.215
+                           excluding the single largest opener     45124            0.132                    0.499                        0.226
+                       nearby replacements counted as closings     47108            0.133                    0.501                        0.223
+     adding undated sites that started below 25% of peer level     48799            0.150                    0.499                        0.217
+                       adding every undated site (upper bound)     51433            0.178                    0.507                        0.233
+
+7. Main tables
+        group_by                    group  openings  closed_by_year1  closed_by_year2  closed_by_year3  closed_by_year4  closed_by_year5  closed5_low  closed5_high  replaced_by_nearby_site_by_year5  five_year_survival  reached_peer_level_by_year1  reached_peer_level_by_year3  reached_peer_level_by_year5  largest_bank_share_of_openings
+             all                      all     47108            0.021            0.047            0.073            0.100            0.127        0.124         0.130                             0.006               0.873                        0.094                        0.165                        0.223                           0.042
+      size_class                 10b_100b      6494            0.028            0.064            0.095            0.129            0.164        0.155         0.173                             0.004               0.836                        0.135                        0.199                        0.248                           0.044
+      size_class                   1b_10b      9331            0.025            0.055            0.087            0.119            0.148        0.141         0.156                             0.007               0.852                        0.116                        0.197                        0.258                           0.009
+      size_class                over_100b      7206            0.015            0.034            0.053            0.070            0.094        0.088         0.101                             0.003               0.906                        0.056                        0.102                        0.163                           0.275
+      size_class                 under_1b     24077            0.020            0.044            0.068            0.094            0.119        0.115         0.124                             0.007               0.881                        0.085                        0.163                        0.221                           0.002
+     market_type              large_metro     25642            0.021            0.048            0.076            0.104            0.133        0.129         0.138                             0.005               0.867                        0.085                        0.151                        0.208                           0.065
+     market_type             micropolitan      3732            0.018            0.033            0.054            0.073            0.095        0.086         0.104                             0.013               0.905                        0.104                        0.183                        0.242                           0.004
+     market_type                    rural      2484            0.019            0.037            0.057            0.072            0.087        0.077         0.099                             0.010               0.913                        0.153                        0.229                        0.289                           0.005
+     market_type              small_metro     15250            0.024            0.051            0.076            0.105            0.132        0.127         0.137                             0.005               0.868                        0.096                        0.175                        0.234                           0.021
+             era                1995-1999     10558            0.030            0.063            0.095            0.126            0.155        0.148         0.162                             0.007               0.845                        0.108                        0.183                        0.245                           0.020
+             era                2000-2004     10766            0.024            0.048            0.067            0.091            0.114        0.108         0.120                             0.006               0.886                        0.096                        0.181                        0.245                           0.024
+             era                2005-2009     14306            0.017            0.043            0.072            0.099            0.127        0.122         0.132                             0.005               0.873                        0.079                        0.146                        0.200                           0.046
+             era                2010-2014      5245            0.015            0.035            0.056            0.085            0.115        0.107         0.124                             0.004               0.885                        0.096                        0.154                        0.210                           0.140
+             era                2015-2021      6233            0.017            0.040            0.064            0.087            0.115        0.107         0.123                             0.006               0.885                        0.100                        0.161                        0.213                           0.092
+   size_x_market   10b_100b | large_metro      4658            0.026            0.061            0.089            0.121            0.152        0.142         0.163                             0.004               0.848                        0.124                        0.187                        0.236                           0.047
+   size_x_market  10b_100b | micropolitan       134            0.075            0.142            0.172            0.216            0.276        0.207         0.357                             0.007               0.724                        0.179                        0.254                        0.269                           0.075
+   size_x_market         10b_100b | rural        46            0.109            0.152            0.261            0.304            0.348        0.227         0.492                             0.000               0.652                        0.130                        0.174                        0.196                           0.174
+   size_x_market   10b_100b | small_metro      1656            0.030            0.065            0.101            0.141            0.181        0.163         0.200                             0.003               0.819                        0.162                        0.228                        0.283                           0.060
+   size_x_market     1b_10b | large_metro      5471            0.022            0.054            0.088            0.120            0.151        0.142         0.161                             0.005               0.849                        0.115                        0.195                        0.254                           0.009
+   size_x_market    1b_10b | micropolitan       479            0.021            0.031            0.065            0.090            0.127        0.100         0.160                             0.017               0.873                        0.132                        0.225                        0.290                           0.019
+   size_x_market           1b_10b | rural       165            0.018            0.048            0.085            0.145            0.158        0.110         0.221                             0.018               0.842                        0.206                        0.309                        0.364                           0.048
+   size_x_market     1b_10b | small_metro      3216            0.030            0.059            0.090            0.121            0.146        0.135         0.159                             0.006               0.854                        0.112                        0.192                        0.254                           0.012
+   size_x_market  over_100b | large_metro      6086            0.013            0.031            0.049            0.064            0.088        0.081         0.095                             0.003               0.912                        0.053                        0.096                        0.155                           0.272
+   size_x_market over_100b | micropolitan        47            0.000            0.043            0.128            0.149            0.170        0.089         0.301                             0.021               0.830                        0.149                        0.170                        0.213                           0.234
+   size_x_market        over_100b | rural        20              NaN              NaN              NaN              NaN              NaN          NaN           NaN                               NaN                 NaN                          NaN                          NaN                          NaN                             NaN
+   size_x_market  over_100b | small_metro      1053            0.026            0.049            0.074            0.097            0.127        0.108         0.149                             0.000               0.873                        0.070                        0.128                        0.206                           0.299
+   size_x_market   under_1b | large_metro      9427            0.022            0.050            0.079            0.112            0.143        0.136         0.150                             0.006               0.857                        0.070                        0.143                        0.201                           0.003
+   size_x_market  under_1b | micropolitan      3072            0.016            0.029            0.046            0.063            0.080        0.071         0.091                             0.013               0.920                        0.096                        0.173                        0.234                           0.004
+   size_x_market         under_1b | rural      2253            0.017            0.034            0.051            0.063            0.077        0.066         0.089                             0.010               0.923                        0.149                        0.223                        0.285                           0.006
+   size_x_market   under_1b | small_metro      9325            0.020            0.045            0.068            0.093            0.119        0.112         0.126                             0.005               0.881                        0.082                        0.164                        0.222                           0.002
+      first_year                     1995      1746            0.018            0.058            0.084            0.120            0.155        0.138         0.172                             0.010               0.845                        0.084                        0.170                        0.238                           0.008
+      first_year                     1996      1876            0.035            0.058            0.081            0.114            0.141        0.126         0.158                             0.008               0.859                        0.096                        0.174                        0.237                           0.007
+      first_year                     1997      2205            0.031            0.058            0.087            0.112            0.144        0.130         0.159                             0.003               0.856                        0.162                        0.229                        0.291                           0.091
+      first_year                     1998      2284            0.036            0.074            0.116            0.151            0.180        0.165         0.197                             0.007               0.820                        0.095                        0.165                        0.225                           0.044
+      first_year                     1999      2447            0.030            0.065            0.103            0.128            0.152        0.138         0.166                             0.007               0.848                        0.097                        0.172                        0.233                           0.022
+      first_year                     2000      2122            0.027            0.055            0.079            0.110            0.135        0.121         0.150                             0.004               0.865                        0.096                        0.190                        0.252                           0.016
+      first_year                     2001      2024            0.025            0.056            0.079            0.109            0.128        0.114         0.143                             0.006               0.872                        0.105                        0.193                        0.257                           0.019
+      first_year                     2002      1873            0.023            0.038            0.063            0.080            0.103        0.090         0.117                             0.009               0.897                        0.107                        0.180                        0.247                           0.022
+      first_year                     2003      2136            0.018            0.049            0.062            0.078            0.103        0.091         0.117                             0.006               0.897                        0.100                        0.188                        0.253                           0.047
+      first_year                     2004      2611            0.027            0.041            0.054            0.079            0.104        0.093         0.116                             0.006               0.896                        0.079                        0.159                        0.223                           0.049
+      first_year                     2005      2956            0.014            0.035            0.064            0.090            0.118        0.107         0.130                             0.009               0.882                        0.076                        0.142                        0.211                           0.041
+      first_year                     2006      3114            0.011            0.034            0.053            0.088            0.111        0.101         0.123                             0.005               0.889                        0.074                        0.135                        0.198                           0.045
+      first_year                     2007      3288            0.019            0.046            0.081            0.103            0.133        0.121         0.145                             0.006               0.867                        0.064                        0.146                        0.193                           0.036
+      first_year                     2008      2965            0.025            0.062            0.092            0.121            0.153        0.141         0.167                             0.002               0.847                        0.092                        0.163                        0.201                           0.037
+      first_year                     2009      1983            0.019            0.033            0.065            0.090            0.115        0.102         0.130                             0.003               0.885                        0.092                        0.145                        0.198                           0.100
+      first_year                     2010      1209            0.011            0.035            0.051            0.077            0.099        0.084         0.117                             0.006               0.901                        0.117                        0.161                        0.211                           0.076
+      first_year                     2011      1026            0.018            0.043            0.060            0.093            0.123        0.104         0.144                             0.005               0.877                        0.097                        0.157                        0.212                           0.149
+      first_year                     2012      1091            0.014            0.030            0.051            0.078            0.106        0.089         0.126                             0.003               0.894                        0.094                        0.160                        0.232                           0.216
+      first_year                     2013       986            0.020            0.032            0.055            0.087            0.119        0.100         0.140                             0.002               0.881                        0.071                        0.140                        0.195                           0.149
+      first_year                     2014       933            0.012            0.038            0.063            0.094            0.134        0.114         0.157                             0.003               0.866                        0.093                        0.150                        0.199                           0.115
+      first_year                     2015       812            0.015            0.044            0.071            0.105            0.133        0.111         0.158                             0.005               0.867                        0.087                        0.158                        0.224                           0.044
+      first_year                     2016       792            0.011            0.029            0.064            0.085            0.135        0.113         0.161                             0.009               0.865                        0.105                        0.172                        0.220                           0.028
+      first_year                     2017       788            0.019            0.042            0.069            0.103            0.132        0.110         0.157                             0.006               0.868                        0.118                        0.173                        0.225                           0.028
+      first_year                     2018       839            0.017            0.033            0.052            0.077            0.099        0.081         0.121                             0.007               0.901                        0.086                        0.144                        0.210                           0.063
+      first_year                     2019       935            0.017            0.043            0.071            0.093            0.120        0.101         0.142                             0.006               0.880                        0.110                        0.173                        0.205                           0.080
+      first_year                     2020       996            0.015            0.049            0.070            0.088            0.108        0.091         0.129                             0.005               0.892                        0.101                        0.166                        0.216                           0.168
+      first_year                     2021      1071            0.024            0.039            0.055            0.067            0.088        0.072         0.106                             0.005               0.912                        0.092                        0.144                        0.200                           0.191
