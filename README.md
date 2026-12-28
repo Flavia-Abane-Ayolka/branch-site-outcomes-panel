@@ -1,8 +1,8 @@
 # Branch Site Outcomes Panel
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25730249.svg)](https://doi.org/10.5281/zenodo.25730249)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25730248.svg)](https://doi.org/10.5281/zenodo.25730248)
 
-**Status:** Final v1.0.0 | **Maintainer:** Flavia Abane Ayolka, [ORCID 0009-0002-0001-7550](https://orcid.org/0009-0002-0001-7550) | **License:** code MIT, data CC BY 4.0
+**Status:** Final v1.1.0 | **Maintainer:** Flavia Abane Ayolka, [ORCID 0009-0002-0001-7550](https://orcid.org/0009-0002-0001-7550) | **License:** code MIT, data CC BY 4.0
 
 **In plain terms:** When an organization wants to open a new location, it approves a forecast. It seldom publishes what happened next. Bank branches are a rare public exception. This project follows every ordinary US bank branch site from 1994 to 2026 and shows how fast new ones grew and how many closed.
 
@@ -57,6 +57,7 @@ python code/03_analyze.py
 python code/04_extended.py
 python code/05_figures.py
 python code/06_docs.py
+python code/07_paper_analysis.py   # extra results and figures for the preprint
 python -m pytest tests
 ```
 
@@ -89,4 +90,6 @@ AI assistance: Claude (Anthropic) helped write the code and draft the documents.
 
 ## Citation
 
-Ayolka, F. A. (2026). *Branch Site Outcomes Panel* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25730249
+Ayolka, F. A. (2026). *Branch Site Outcomes Panel* (Version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25730248
+
+This DOI always leads to the newest version. Version 1.0.0 is https://doi.org/10.5281/zenodo.25730249. Version 1.1.0 adds the preprint's analysis script (`code/07_paper_analysis.py`) and its results (`report/paper_stats.json`). The data are unchanged.
