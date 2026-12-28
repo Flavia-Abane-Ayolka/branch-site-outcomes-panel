@@ -1,0 +1,38 @@
+name: Rebuild from public sources
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Unpack project files (first run only)
+        run: if [ -f project-files.zip ]; then unzip -oq project-files.zip && rm project-files.zip; fi
+      - run: pip install -r requirements.txt
+      - name: Download, build and analyze
+        run: |
+          cp report/stats.json /tmp/published_stats.json
+          mkdir -p data/processed
+          python code/01_fetch.py
+          python code/02_build.py
+          python code/03_analyze.py
+          python code/04_extended.py
+          python code/05_figures.py
+          python code/06_docs.py
+          python -m pytest -q tests
+      - name: Confirm the numbers match the published ones
+        run: |
+          cmp report/stats.json /tmp/published_stats.json && echo "MATCH: headline numbers are identical"
+          sha256sum data/processed/*
+      - name: Save results
+        run: |
+          git config user.name "Flavia Abane Ayolka"
+          git config user.email "ayolkaflavia@gmail.com"
+          git add -A
+          git commit -m "Version 1.0.0: data rebuilt from FDIC, Census and BLS sources" || echo "nothing to save"
+          git push
