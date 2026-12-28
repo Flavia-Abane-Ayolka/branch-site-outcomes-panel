@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Branch Site Outcomes Panel</title>
+<meta name="description" content="What happened to 47,108 new US bank branches after they opened: how fast deposits grew, and how many closed within five years. Open data, 1994 to 2026.">
+<meta name="author" content="Flavia Abane Ayolka">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Branch Site Outcomes Panel">
+<meta property="og:description" content="What happened to 47,108 new US bank branches after they opened: how fast deposits grew, and how many closed within five years. Open data, 1994 to 2026.">
+<meta property="og:url" content="https://flavia-abane-ayolka.github.io/branch-site-outcomes-panel/">
+<meta property="og:image" content="https://flavia-abane-ayolka.github.io/branch-site-outcomes-panel/report/figures/fig1_ramp.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --ink:#1d2433; --muted:#5b6475; --line:#e3e6ec; --accent:#1f5fa8; --bg:#fbfbf9; --card:#ffffff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: Georgia, "Times New Roman", serif; color:var(--ink); background:var(--bg); line-height:1.6; font-size:18px; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+  header { background:#14213d; color:#fff; padding: 56px 0 44px; }
+  header .kicker { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:#b9c7e4; margin:0 0 12px; }
+  header h1 { font-size: 40px; line-height:1.15; margin:0 0 16px; font-weight:normal; }
+  header p.lede { font-size:20px; color:#e7ecf6; margin:0 0 24px; max-width: 680px; }
+  .byline { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size:15px; color:#d7deec; }
+  .byline a { color:#fff; }
+  .buttons { margin-top:24px; display:flex; flex-wrap:wrap; gap:12px; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .btn { display:inline-block; padding:10px 18px; border-radius:6px; text-decoration:none; font-size:15px; font-weight:600; }
+  .btn.primary { background:#fff; color:#14213d; }
+  .btn.ghost { border:1px solid #8ea2cc; color:#fff; }
+  main { padding: 16px 0 48px; }
+  h2 { font-size: 27px; font-weight:normal; margin: 48px 0 12px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+  ol.findings { padding-left: 0; list-style:none; counter-reset:f; }
+  ol.findings li { counter-increment:f; position:relative; padding: 18px 20px 18px 64px; margin: 0 0 14px; background:var(--card); border:1px solid var(--line); border-radius:8px; }
+  ol.findings li::before { content: counter(f); position:absolute; left:20px; top:16px; width:30px; height:30px; border-radius:50%; background:var(--accent); color:#fff; font-family: system-ui, sans-serif; font-size:15px; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  ol.findings strong { display:block; margin-bottom:4px; }
+  figure { margin: 28px 0; background:var(--card); border:1px solid var(--line); border-radius:8px; padding: 16px; }
+  figure img { width:100%; height:auto; display:block; }
+  figcaption { font-size:15px; color:var(--muted); margin-top:10px; font-style:italic; }
+  ol.steps li { margin-bottom:8px; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14.5px; background:#eef1f6; padding: 1px 5px; border-radius:4px; }
+  table { width:100%; border-collapse: collapse; font-size:16px; background:var(--card); }
+  th, td { text-align:left; padding: 9px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-family: system-ui, sans-serif; font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+  .cite { background:var(--card); border-left:4px solid var(--accent); padding: 14px 18px; font-size:16px; }
+  a { color: var(--accent); }
+  footer { border-top:1px solid var(--line); padding: 24px 0 40px; font-family: system-ui, sans-serif; font-size:14px; color:var(--muted); }
+  @media (max-width: 600px) { body{font-size:17px;} header h1{font-size:30px;} ol.findings li{padding-left:56px;} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="kicker">Open data &middot; New-site performance</p>
+    <h1>Branch Site Outcomes Panel</h1>
+    <p class="lede">What happened to 47,108 new US bank branches after they opened: how fast their deposits grew, and how many closed within five years.</p>
+    <div class="byline">Flavia Abane Ayolka, Independent Researcher &middot; <a href="https://orcid.org/0009-0002-0001-7550">ORCID 0009-0002-0001-7550</a></div>
+    <div class="buttons">
+      <a class="btn primary" href="https://doi.org/10.5281/zenodo.25730249">Dataset on Zenodo (DOI)</a>
+      <a class="btn ghost" href="https://github.com/Flavia-Abane-Ayolka/branch-site-outcomes-panel">Code and data on GitHub</a>
+      <a class="btn ghost" href="https://github.com/Flavia-Abane-Ayolka/branch-site-outcomes-panel/blob/main/docs/METHODOLOGY.md">Methodology</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Why it matters</h2>
+  <p>Organizations approve new locations on a forecast and seldom publish what happened next. Bank branches are a rare public exception, because each branch's deposits are reported to the FDIC every June. This project turns 33 years of those reports into a benchmark for judging new-site plans.</p>
+
+  <h2>What it shows</h2>
+  <ol class="findings">
+    <li><strong>New sites take longer than five years to catch up.</strong>The median new branch held 25% of the deposits of an established local branch after one year, 41% after three and 50% after five. These medians cover sites still open and reporting.</li>
+    <li><strong>Matching the neighbors within five years is unusual.</strong>Only 22% of new sites had reached the established local level at least once by year five, and 33% by year ten.</li>
+    <li><strong>About one in eight closed within five years.</strong>The share is 12.7% (95% range 11.6% to 13.9%). Under nine versions of the rules it runs from 12.6% to 17.8%. A closing is not evidence that a branch failed: some follow a merger.</li>
+    <li><strong>Closing rates differed by bank size and place.</strong>They ran from 9.4% at banks with $100 billion or more to 16.4% at banks with $10 to $100 billion, and from 8.7% in rural areas to 13.3% in the largest metro areas.</li>
+    <li><strong>Finer categories added little to prediction.</strong>Tested on 6,233 later openings, one overall benchmark did almost as well as benchmarks split by bank size and market type. It predicted that 13.0% would close; 11.5% did.</li>
+  </ol>
+
+  <figure>
+    <img src="report/figures/fig1_ramp.png" alt="Line chart: the median new branch rises from 11 percent of established local deposits in its first survey to 50 percent after five years">
+    <figcaption>Figure 1. Deposits of new sites as a share of established local branches. The line is the median and the band covers the middle half of sites.</figcaption>
+  </figure>
+  <figure>
+    <img src="report/figures/fig2_closures.png" alt="Dot chart: share of new sites closed within five years, by bank size and market type">
+    <figcaption>Figure 2. Share of new sites closed within five years, by bank size and market type.</figcaption>
+  </figure>
+  <figure>
+    <img src="report/figures/fig3_openings_closings.png" alt="Line chart: new sites and closings per year, 2001 to 2026">
+    <figcaption>Figure 3. New sites and closings by survey year, 2001 to 2026.</figcaption>
+  </figure>
+
+  <h2>Use it in three steps</h2>
+  <ol class="steps">
+    <li>Take the plan's forecast for years 1, 3 and 5, and express it as a share of what established sites nearby already achieve.</li>
+    <li>Compare it with the record: 25%, 41% and 50% at the median. For the full spread, open <a href="https://github.com/Flavia-Abane-Ayolka/branch-site-outcomes-panel/blob/main/report/tables/ramp_by_group.csv"><code>ramp_by_group.csv</code></a>.</li>
+    <li>If the forecast sits well above that range, ask what makes this site different. Then allow for the chance that it closes.</li>
+  </ol>
+  <p>These are descriptions of past bank branches, not targets. Deposits are not profit. The FDIC data covers no credit union branches, and other industries may grow at a different pace.</p>
+
+  <h2>What is available</h2>
+  <table>
+    <tr><th>Item</th><th>Contents</th></tr>
+    <tr><td><a href="https://doi.org/10.5281/zenodo.25730249">Dataset (Zenodo)</a></td><td>Everything below, archived with a DOI</td></tr>
+    <tr><td><a href="https://github.com/Flavia-Abane-Ayolka/branch-site-outcomes-panel/blob/main/data/processed/new_sites.csv"><code>new_sites.csv</code></a></td><td>51,668 new sites, one row each, with deposits at years 0, 1, 3 and 5. Opens in Excel</td></tr>
+    <tr><td><code>panel_branch_year.parquet</code></td><td>2,435,548 yearly records for 140,270 branch sites</td></tr>
+    <tr><td><code>branch_events.parquet</code></td><td>345,937 openings, moves, ownership changes and closings, each labeled by strength of evidence</td></tr>
+    <tr><td><a href="https://github.com/Flavia-Abane-Ayolka/branch-site-outcomes-panel/tree/main/report/tables">Result tables</a></td><td>Growth, survival, time to reach local levels, robustness and hold-out tests</td></tr>
+    <tr><td><a href="https://github.com/Flavia-Abane-Ayolka/branch-site-outcomes-panel/tree/main/code">Code</a></td><td>Numbered scripts that rebuild every number from public sources. <a href="https://github.com/Flavia-Abane-Ayolka/branch-site-outcomes-panel/actions/workflows/reproduce.yml">See the public rebuild</a></td></tr>
+  </table>
+  <p>Before quoting a number, read the <a href="https://github.com/Flavia-Abane-Ayolka/branch-site-outcomes-panel/blob/main/docs/LIMITATIONS.md">limitations</a>. New to the project? Start with <a href="https://github.com/Flavia-Abane-Ayolka/branch-site-outcomes-panel/blob/main/docs/START_HERE.md">Start Here</a>.</p>
+
+  <h2>Earlier work</h2>
+  <p>Benson, Bord, Garner and Taragin at the Federal Reserve Board studied the growth and survival of new branches from 1975 to 2020 in <a href="https://www.federalreserve.gov/econres/notes/feds-notes/size-and-survival-of-entrants-to-retail-banking-20230901.html">Size and Survival of Entrants to Retail Banking (2023)</a>. They report that almost 30% close within ten years. This panel finds 25.0%, using different rules. It adds open site-level data through 2026, growth measured against established branches in the same county and year, and a test on later openings.</p>
+
+  <h2>Cite</h2>
+  <p class="cite">Ayolka, F. A. (2026). <em>Branch Site Outcomes Panel</em> (Version 1.0.0) [Data set]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25730249">https://doi.org/10.5281/zenodo.25730249</a></p>
+</main>
+
+<footer>
+  <div class="wrap">Code: MIT. Data and documents: CC BY 4.0. Built from public data of the FDIC, the U.S. Census Bureau and the Bureau of Labor Statistics. This is not an official government product.</div>
+</footer>
+</body>
+</html>
